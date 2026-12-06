@@ -1,0 +1,17 @@
+{
+  "name": "Study Command Centre",
+  "short_name": "Studyspace",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbfaff",
+  "theme_color": "#f4efff",
+  "description": "A personal, flexible study management app.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
