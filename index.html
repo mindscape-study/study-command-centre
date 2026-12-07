@@ -1,79 +1,16 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f4efff">
-  <meta name="description" content="A personal, flexible study command centre.">
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <title>Study Command Centre</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f5f3ee"><meta name="description" content="Mindscape — Your Studies. One Organised Space."><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><title>Mindscape</title>
 </head>
 <body>
-  <header class="topbar">
-    <div><div class="eyebrow">YOUR PERSONAL SPACE</div><h1>Study<span>space</span> ✦</h1></div>
-    <button class="icon-btn" id="backupBtn" aria-label="Backup data" title="Backup / Restore">↥</button>
-  </header>
-
-  <main>
-    <section class="welcome card">
-      <div><p class="eyebrow">A LITTLE PROGRESS, EVERY DAY</p><h2>Welcome back 🌷</h2><p class="muted">Your study journey, organised your way.</p></div>
-      <div class="flower">✿</div>
-    </section>
-
-    <section class="stats-grid">
-      <article class="stat-card blue"><span>Subjects</span><strong id="subjectCount">0</strong><small>in your library</small></article>
-      <article class="stat-card pink"><span>Study entries</span><strong id="entryCount">0</strong><small>logged so far</small></article>
-      <article class="stat-card lilac"><span>Active days</span><strong id="activeDays">0</strong><small>days with study logged</small></article>
-    </section>
-
-    <section class="section-head"><div><p class="eyebrow">YOUR WORKSPACE</p><h2>Quick access</h2></div></section>
-    <nav class="quick-grid">
-      <button class="quick-card" data-view="subjects"><span class="tile blue">▤</span><b>Subjects</b><small>Build your syllabus</small></button>
-      <button class="quick-card" data-view="log"><span class="tile pink">＋</span><b>Study log</b><small>Record any date</small></button>
-      <button class="quick-card" data-view="timeline"><span class="tile lilac">▦</span><b>Timeline</b><small>Look back at your work</small></button>
-      <button class="quick-card" data-view="backup"><span class="tile cream">↥</span><b>Backup</b><small>Keep your data safe</small></button>
-    </nav>
-
-    <section class="section-head"><div><p class="eyebrow">KEEP THE MOMENTUM</p><h2>Recent activity</h2></div><button class="text-btn" data-view="timeline">View all</button></section>
-    <div id="recentList" class="list-card"><div class="empty">Your study entries will appear here. Start with one small step ✨</div></div>
-
-    <section id="view" class="view-panel hidden"></section>
-  </main>
-
-  <nav class="bottom-nav">
-    <button class="nav-item active" data-view="home"><span>⌂</span>Home</button>
-    <button class="nav-item" data-view="subjects"><span>▤</span>Subjects</button>
-    <button class="nav-add" data-view="log">＋</button>
-    <button class="nav-item" data-view="timeline"><span>▦</span>Timeline</button>
-    <button class="nav-item" data-view="backup"><span>↥</span>Backup</button>
-  </nav>
-
-  <dialog id="subjectDialog">
-    <form method="dialog" id="subjectForm">
-      <div class="dialog-head"><div><p class="eyebrow">BUILD YOUR LIBRARY</p><h2>New subject</h2></div><button class="close-btn" value="cancel" aria-label="Close">×</button></div>
-      <label>Subject name<input id="subjectName" required maxlength="70" placeholder="e.g. Mathematics"></label>
-      <label>Chapters (optional)<textarea id="chapterNames" rows="4" placeholder="One chapter per line"></textarea></label>
-      <div class="form-actions"><button class="btn secondary" value="cancel">Cancel</button><button class="btn primary" id="saveSubject" value="default">Add subject</button></div>
-    </form>
-  </dialog>
-
-  <dialog id="entryDialog">
-    <form method="dialog" id="entryForm">
-      <div class="dialog-head"><div><p class="eyebrow">CAPTURE YOUR PROGRESS</p><h2>Study entry</h2></div><button class="close-btn" value="cancel" aria-label="Close">×</button></div>
-      <label>Date<input id="entryDate" type="date" required></label>
-      <label>Subject<select id="entrySubject" required></select></label>
-      <label>Chapter / topic<input id="entryTopic" maxlength="100" placeholder="e.g. Introduction to limits"></label>
-      <label>Activity<select id="entryActivity"><option>Lecture</option><option>Reading</option><option>Homework</option><option>Question practice</option><option>Notes</option><option>Revision</option><option>Test</option><option>Custom</option></select></label>
-      <label>Duration in minutes (optional)<input id="entryDuration" type="number" min="0" max="1440" placeholder="e.g. 90"></label>
-      <label>Notes (optional)<textarea id="entryNotes" rows="2" placeholder="Anything worth remembering?"></textarea></label>
-      <div class="form-actions"><button class="btn secondary" value="cancel">Cancel</button><button class="btn primary" id="saveEntry" value="default">Save entry</button></div>
-    </form>
-  </dialog>
-
-  <input type="file" id="restoreFile" accept="application/json,.json" hidden>
-  <div id="toast" role="status" class="toast"></div>
-  <script src="app.js"></script>
-</body>
-</html>
+<div id="splash" aria-hidden="true"><div class="splash-mark">⌁</div><div class="splash-name">Mindscape</div><p>Your Studies. One Organised Space.</p><span class="sparkle">✦</span></div>
+<header class="topbar"><div><div class="eyebrow">YOUR PERSONAL STUDY SPACE</div><h1>Mindscape<span> ✦</span></h1></div><button class="icon-btn" id="settingsShortcut" aria-label="Settings">⚙</button></header>
+<main><div class="welcome card"><div><p class="eyebrow" id="todayLabel">YOUR DAY, YOUR PACE</p><h2 id="greeting">Welcome to Mindscape</h2><p class="muted">Your Studies. One Organised Space.</p></div><div class="flower">✿</div></div>
+<section class="stats-grid"><article class="stat-card blue"><span>Syllabus progress</span><strong id="overallProgress">0%</strong><small id="chapterSummary">0 chapters completed</small></article><article class="stat-card sage"><span>Study sessions</span><strong id="sessionCount">0</strong><small>logged so far</small></article><article class="stat-card lilac"><span>Active days</span><strong id="activeDays">0</strong><small>days with study logged</small></article></section>
+<section class="section-head"><div><p class="eyebrow">YOUR WORKSPACE</p><h2>Quick actions</h2></div></section><div class="quick-grid"><button class="quick-card" data-view="syllabus"><span class="tile blue">▤</span><b>Syllabus</b><small>Subjects & chapters</small></button><button class="quick-card" data-view="log"><span class="tile pink">＋</span><b>Log study</b><small>Record a session</small></button><button class="quick-card" data-view="revision"><span class="tile lilac">↻</span><b>Revision</b><small>Keep knowledge fresh</small></button><button class="quick-card" data-view="calendar"><span class="tile cream">▦</span><b>Calendar</b><small>Plan your days</small></button></div>
+<section class="section-head"><div><p class="eyebrow">KEEP THE MOMENTUM</p><h2>Recent activity</h2></div><button class="text-btn" data-view="log">View log</button></section><div id="recentList" class="list-card"><div class="empty">Your study activity will appear here.</div></div>
+<section id="view" class="view-panel hidden" aria-live="polite"></section></main>
+<nav class="bottom-nav" aria-label="Main navigation"><button class="nav-item active" data-view="home"><span>⌂</span>Home</button><button class="nav-item" data-view="syllabus"><span>▤</span>Syllabus</button><button class="nav-add" data-view="log" aria-label="Log study">＋</button><button class="nav-item" data-view="revision"><span>↻</span>Revision</button><button class="nav-item" data-view="calendar"><span>▦</span>Calendar</button><button class="nav-item" data-view="more"><span>•••</span>More</button></nav>
+<dialog id="modal"><form id="modalForm"><div class="dialog-head"><div><p class="eyebrow" id="modalEyebrow">MINDSCAPE</p><h2 id="modalTitle">Add item</h2></div><button type="button" class="close-btn" id="modalClose" aria-label="Close">×</button></div><div id="modalFields"></div><div class="form-actions"><button type="button" class="btn secondary" id="modalCancel">Cancel</button><button type="submit" class="btn primary" id="modalSave">Save</button></div></form></dialog>
+<input type="file" id="restoreFile" accept="application/json,.json" hidden><div id="toast" role="status" class="toast"></div><script src="app.js"></script></body></html>

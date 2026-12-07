@@ -1,17 +1,11 @@
 {
-  "name": "Study Command Centre",
-  "short_name": "Studyspace",
+  "name": "Mindscape — Your Studies. One Organised Space.",
+  "short_name": "Mindscape",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#fbfaff",
-  "theme_color": "#f4efff",
-  "description": "A personal, flexible study management app.",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
+  "background_color": "#f7f6f2",
+  "theme_color": "#f7f6f2",
+  "description": "A calm, flexible, local-first study management space.",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
 }
