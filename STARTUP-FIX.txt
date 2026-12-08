@@ -1,5 +1,0 @@
-Mindscape Update 3 startup repair
-
-Fixed the startup ReferenceError: selectedDate called day() before the day constant was initialized. The day() declaration now appears before selectedDate is initialized.
-
-This patch preserves the existing IndexedDB database name and does not clear user data. Keep your JSON backup.
