@@ -1,0 +1,1 @@
+Mindscape Update 5. Existing startup safety handling retained. This release changes progress linkage, analytics and cache version. Preserve your JSON backup.

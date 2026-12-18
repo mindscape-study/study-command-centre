@@ -1,0 +1,9 @@
+Mindscape stable recovery package
+
+This package restores the previously supplied Bulletin Board Update baseline.
+It intentionally does NOT include the later Learning & Performance additions,
+because those updates caused runtime/navigation problems and have not been
+fully verified. Existing IndexedDB data is not cleared by these files.
+
+Before deployment, keep a copy of your current repository and your current ZIP.
+Do not clear browser site data or IndexedDB.
